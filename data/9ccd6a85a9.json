@@ -1,16 +1,16 @@
 {
   "carte": "44111",
   "name": "Ya",
-  "yesterday_date": "2026-12-03",
-  "yesterday_date_pretty": "le 3 décembre 2026",
+  "yesterday_date": "2026-12-05",
+  "yesterday_date_pretty": "le 5 décembre 2026",
   "visits": [
     {
-      "etab_name": "HÔTEL INTERCONTINENTAL GENÈVE",
-      "etab_slug": "bpnight-hotel-intercontinental-geneve",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/bpnight-hotel-intercontinental-geneve.jpg",
-      "visite_id": "v_75539b21b7a0",
-      "canton": "Genève",
-      "date_iso": "2026-12-03"
+      "etab_name": "LAUSANNE PALACE",
+      "etab_slug": "bpnight-hotel-lausanne-palace",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/bpnight-hotel-lausanne-palace.jpg",
+      "visite_id": "v_827a1062090e",
+      "canton": "Vaud",
+      "date_iso": "2026-12-05"
     }
   ],
   "suggestions": [
