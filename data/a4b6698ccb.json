@@ -1,16 +1,16 @@
 {
   "carte": "35026",
   "name": "MARISA",
-  "yesterday_date": "2026-12-03",
-  "yesterday_date_pretty": "le 3 décembre 2026",
+  "yesterday_date": "2026-12-08",
+  "yesterday_date_pretty": "le 8 décembre 2026",
   "visits": [
     {
-      "etab_name": "Namasté",
-      "etab_slug": "namaste",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/namaste.jpg",
-      "visite_id": "v_4257db4a13df",
+      "etab_name": "INITIA SPA LAUSANNE",
+      "etab_slug": null,
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/_default.jpg",
+      "visite_id": "v_1606d5aeb077",
       "canton": "Vaud",
-      "date_iso": "2026-12-03"
+      "date_iso": "2026-12-08"
     }
   ],
   "suggestions": [
@@ -42,7 +42,7 @@
       "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/boutique-skin-spa-clarins-vevey.jpg",
       "etab_url_public": "https://www.bodypass.ch/etablissements/boutique-skin-spa-clarins-vevey/",
       "canton": null,
-      "visites": 9,
+      "visites": 11,
       "note": "5/5",
       "blurb": null,
       "reason": "Nouveau partenaire du réseau"
