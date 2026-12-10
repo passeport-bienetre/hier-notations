@@ -1,16 +1,16 @@
 {
   "carte": "44187",
   "name": "Malivia",
-  "yesterday_date": "2026-12-08",
-  "yesterday_date_pretty": "le 8 décembre 2026",
+  "yesterday_date": "2026-12-09",
+  "yesterday_date_pretty": "le 9 décembre 2026",
   "visits": [
     {
-      "etab_name": "Institut Osmose",
-      "etab_slug": "institut-osmose",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/institut-osmose.jpg",
-      "visite_id": "v_e3d446dedec6",
+      "etab_name": "Flaventino coiffure Aubonne",
+      "etab_slug": "flaventino-coiffure-aubonne",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/flaventino-coiffure-aubonne.jpg",
+      "visite_id": "v_6131aecfadf3",
       "canton": "Vaud",
-      "date_iso": "2026-12-08"
+      "date_iso": "2026-12-09"
     }
   ],
   "suggestions": [
@@ -42,7 +42,7 @@
       "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/boutique-skin-spa-clarins-vevey.jpg",
       "etab_url_public": "https://www.bodypass.ch/etablissements/boutique-skin-spa-clarins-vevey/",
       "canton": null,
-      "visites": 11,
+      "visites": 12,
       "note": "5/5",
       "blurb": null,
       "reason": "Nouveau partenaire du réseau"
