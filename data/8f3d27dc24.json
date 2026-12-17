@@ -1,16 +1,16 @@
 {
   "carte": "38514",
   "name": "Fanny",
-  "yesterday_date": "2026-12-11",
-  "yesterday_date_pretty": "le 11 décembre 2026",
+  "yesterday_date": "2026-12-16",
+  "yesterday_date_pretty": "le 16 décembre 2026",
   "visits": [
     {
-      "etab_name": "Swiss Aesthetica",
-      "etab_slug": "swiss-aesthetica",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/swiss-aesthetica.jpg",
-      "visite_id": "v_48010de55272",
+      "etab_name": "NUTRITION BY AURELIA",
+      "etab_slug": "nutrition-by-aurelia",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/nutrition-by-aurelia.jpg",
+      "visite_id": "v_f484add338ec",
       "canton": "Vaud",
-      "date_iso": "2026-12-11"
+      "date_iso": "2026-12-16"
     }
   ],
   "suggestions": [
@@ -20,7 +20,7 @@
       "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/1er-acte-coiffure.jpg",
       "etab_url_public": "https://www.bodypass.ch/etablissements/1er-acte-coiffure/",
       "canton": "Vaud",
-      "visites": 765,
+      "visites": 768,
       "note": "5/5",
       "blurb": "Au cœur de Lausanne, le salon contemporain de Roberto et son équipe joue la tendance, le savoir-faire et le conseil sur-mesure, entre détente et identité.",
       "reason": "Nous pensons que vous allez aimer"
