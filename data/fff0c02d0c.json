@@ -1,16 +1,16 @@
 {
   "carte": "36190",
   "name": "Isabelle",
-  "yesterday_date": "2026-12-11",
-  "yesterday_date_pretty": "le 11 décembre 2026",
+  "yesterday_date": "2026-12-18",
+  "yesterday_date_pretty": "le 18 décembre 2026",
   "visits": [
     {
-      "etab_name": "CLARINS BOUTIQUE & SKIN SPA GENÈVE",
-      "etab_slug": "clarins-boutique-geneve",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/clarins-boutique-geneve.jpg",
-      "visite_id": "v_739a09dd7f29",
+      "etab_name": "MAISON FLEURS DE COTON",
+      "etab_slug": null,
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/_default.jpg",
+      "visite_id": "v_30e1c6abd9e4",
       "canton": "Genève",
-      "date_iso": "2026-12-11"
+      "date_iso": "2026-12-18"
     }
   ],
   "suggestions": [
@@ -26,14 +26,14 @@
       "reason": "Nous pensons que vous allez aimer"
     },
     {
-      "etab_name": "Hôtel Intercontinental Spa 5 Mondes",
-      "etab_slug": "hotel-intercontinental-spa-5-mondes",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/hotel-intercontinental-spa-5-mondes.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/hotel-intercontinental-spa-5-mondes/",
+      "etab_name": "MAISON DU TEMPS",
+      "etab_slug": "maison-du-temps",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/maison-du-temps.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/maison-du-temps/",
       "canton": "Genève",
-      "visites": 481,
+      "visites": 82,
       "note": "5/5",
-      "blurb": "Au cœur de Genève, l'adresse urbaine signée Cinq Mondes. Rituels d'ailleurs et piscine au 30e étage pour une pause hors du monde.",
+      "blurb": null,
       "reason": "À découvrir dans le canton de Genève"
     },
     {

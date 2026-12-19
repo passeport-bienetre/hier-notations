@@ -1,16 +1,16 @@
 {
   "carte": "37163",
   "name": "Karoline",
-  "yesterday_date": "2026-12-16",
-  "yesterday_date_pretty": "le 16 décembre 2026",
+  "yesterday_date": "2026-12-18",
+  "yesterday_date_pretty": "le 18 décembre 2026",
   "visits": [
     {
-      "etab_name": "Urban Spa",
-      "etab_slug": "urban-spa",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/urban-spa.jpg",
-      "visite_id": "v_c9e0ed97c200",
-      "canton": "Fribourg",
-      "date_iso": "2026-12-16"
+      "etab_name": "Lumen Spa & Wellness",
+      "etab_slug": "lumen-spa-wellness",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/lumen-spa-wellness.jpg",
+      "visite_id": "v_b224dce60e09",
+      "canton": "Valais",
+      "date_iso": "2026-12-18"
     }
   ],
   "suggestions": [
