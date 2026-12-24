@@ -1,16 +1,16 @@
 {
   "carte": "36926",
   "name": "Nastasia",
-  "yesterday_date": "2026-12-15",
-  "yesterday_date_pretty": "le 15 décembre 2026",
+  "yesterday_date": "2026-12-23",
+  "yesterday_date_pretty": "le 23 décembre 2026",
   "visits": [
     {
-      "etab_name": "Lausanne Palace & Spa",
-      "etab_slug": "lausanne-palace-spa",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/lausanne-palace-spa.jpg",
-      "visite_id": "v_78b76495abd5",
-      "canton": "Vaud",
-      "date_iso": "2026-12-15"
+      "etab_name": "CLARINS BOUTIQUE & SKIN SPA VEVEY",
+      "etab_slug": "boutique-skin-spa-clarins-vevey",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/boutique-skin-spa-clarins-vevey.jpg",
+      "visite_id": "v_04ebd180d945",
+      "canton": null,
+      "date_iso": "2026-12-23"
     }
   ],
   "suggestions": [
@@ -26,23 +26,23 @@
       "reason": "Nous pensons que vous allez aimer"
     },
     {
-      "etab_name": "La VILLA Kobido et Massage",
-      "etab_slug": "la-villa",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/la-villa.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/la-villa/",
+      "etab_name": "Chalet Royalp Hôtel & Spa",
+      "etab_slug": "chalet-royalp-hotel-spa",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/chalet-royalp-hotel-spa.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/chalet-royalp-hotel-spa/",
       "canton": "Vaud",
-      "visites": 242,
+      "visites": 992,
       "note": "5/5",
-      "blurb": "La Villa à St-Légier, ancien institut Karin Herzog avec vue lac. Kobido à la rose, sauna infrarouge et Lipo Slim Massage exclusif, le bien-être nocturne en after-work.",
+      "blurb": "Le Spa by RoyAlp dans les alpes vaudoises. 1200 m², 6 cabines dont une suite duo, terrasse extérieure, soins Cellcosmet et Cinq Mondes : la cure d'oxygène signée.",
       "reason": "À découvrir dans le canton de Vaud"
     },
     {
-      "etab_name": "CLARINS BOUTIQUE & SKIN SPA VEVEY",
-      "etab_slug": "boutique-skin-spa-clarins-vevey",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/boutique-skin-spa-clarins-vevey.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/boutique-skin-spa-clarins-vevey/",
-      "canton": null,
-      "visites": 14,
+      "etab_name": "INSTITUT ELO POUR SOI",
+      "etab_slug": "institut-elo-pour-soi",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/institut-elo-pour-soi.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/institut-elo-pour-soi/",
+      "canton": "Vaud",
+      "visites": 8,
       "note": "5/5",
       "blurb": null,
       "reason": "Nouveau partenaire du réseau"
