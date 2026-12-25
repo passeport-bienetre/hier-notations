@@ -1,16 +1,16 @@
 {
   "carte": "35133",
   "name": "Evelyne",
-  "yesterday_date": "2026-12-01",
-  "yesterday_date_pretty": "le 1 décembre 2026",
+  "yesterday_date": "2026-12-24",
+  "yesterday_date_pretty": "le 24 décembre 2026",
   "visits": [
     {
-      "etab_name": "Nail Café",
-      "etab_slug": "nail-cafe",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/nail-cafe.jpg",
-      "visite_id": "v_2a4e103c999c",
+      "etab_name": "Institut Guinot",
+      "etab_slug": "institut-guinot-2",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/institut-guinot-2.jpg",
+      "visite_id": "v_585aa0bc0f90",
       "canton": "Vaud",
-      "date_iso": "2026-12-01"
+      "date_iso": "2026-12-24"
     }
   ],
   "suggestions": [
@@ -31,7 +31,7 @@
       "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/espace-beaute-harmonie.jpg",
       "etab_url_public": "https://www.bodypass.ch/etablissements/espace-beaute-harmonie/",
       "canton": "Vaud",
-      "visites": 90,
+      "visites": 91,
       "note": "5/5",
       "blurb": "L'institut au cœur du quartier de Chailly. Cadre calme et chaleureux pour une pause détente en mode quartier.",
       "reason": "À découvrir dans le canton de Vaud"
@@ -42,7 +42,7 @@
       "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/boutique-skin-spa-clarins-vevey.jpg",
       "etab_url_public": "https://www.bodypass.ch/etablissements/boutique-skin-spa-clarins-vevey/",
       "canton": null,
-      "visites": 8,
+      "visites": 18,
       "note": "5/5",
       "blurb": null,
       "reason": "Nouveau partenaire du réseau"
