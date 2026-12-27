@@ -1,19 +1,30 @@
 {
   "carte": "36479",
   "name": "Céline",
-  "yesterday_date": "2026-12-23",
-  "yesterday_date_pretty": "le 23 décembre 2026",
+  "yesterday_date": "2026-12-26",
+  "yesterday_date_pretty": "le 26 décembre 2026",
   "visits": [
     {
-      "etab_name": "Spa La Santé, Bulles de Champagne",
-      "etab_slug": "la-sante-a-champagne",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/la-sante-a-champagne.jpg",
-      "visite_id": "v_e6633d8142f0",
+      "etab_name": "Arte Beauty EPFL",
+      "etab_slug": "arte-beauty-epfl",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/arte-beauty-epfl.jpg",
+      "visite_id": "v_06231047a144",
       "canton": "Vaud",
-      "date_iso": "2026-12-23"
+      "date_iso": "2026-12-26"
     }
   ],
   "suggestions": [
+    {
+      "etab_name": "Atmosp'hair",
+      "etab_slug": "atmosphair",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/atmosphair.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/atmosphair/",
+      "canton": "Vaud",
+      "visites": 187,
+      "note": "5/5",
+      "blurb": "Le salon de Pully, calme et lumineux entre verdure et coteaux. Conseil personnalisé femmes et hommes, équipe en formation continue : la technique discrète.",
+      "reason": "Nous pensons que vous allez aimer"
+    },
     {
       "etab_name": "Chalet Royalp Hôtel & Spa",
       "etab_slug": "chalet-royalp-hotel-spa",
@@ -23,17 +34,6 @@
       "visites": 992,
       "note": "5/5",
       "blurb": "Le Spa by RoyAlp dans les alpes vaudoises. 1200 m², 6 cabines dont une suite duo, terrasse extérieure, soins Cellcosmet et Cinq Mondes : la cure d'oxygène signée.",
-      "reason": "Nous pensons que vous allez aimer"
-    },
-    {
-      "etab_name": "RUBIS SPA",
-      "etab_slug": "rubis-spa",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/rubis-spa.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/rubis-spa/",
-      "canton": "Vaud",
-      "visites": 179,
-      "note": "5/5",
-      "blurb": "Rubis Spa sur les hauteurs de Corseaux (Vaud), à quelques minutes de Vevey. Pierre et bois naturels, lumière tamisée, loin du tumulte.",
       "reason": "À découvrir dans le canton de Vaud"
     },
     {
