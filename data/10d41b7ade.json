@@ -1,39 +1,39 @@
 {
   "carte": "36172",
   "name": "Martine",
-  "yesterday_date": "2026-12-14",
-  "yesterday_date_pretty": "le 14 décembre 2026",
+  "yesterday_date": "2026-12-28",
+  "yesterday_date_pretty": "le 28 décembre 2026",
   "visits": [
     {
-      "etab_name": "MAISON FLEURS DE COTON",
+      "etab_name": "LES FITNESS HARMONY",
       "etab_slug": null,
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/_default.jpg",
-      "visite_id": "v_755b48d55f30",
-      "canton": "Genève",
-      "date_iso": "2026-12-14"
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/les-fitness-harmony--meyrin.jpg",
+      "visite_id": "v_b8f0cc566b7e",
+      "canton": " ",
+      "date_iso": "2026-12-28"
     }
   ],
   "suggestions": [
     {
-      "etab_name": "Corps Sains",
-      "etab_slug": "corps-sains",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/corps-sains.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/corps-sains/",
+      "etab_name": "FITNESS HARMONY - BLANDONNET",
+      "etab_slug": "les-fitness-harmony/blandonnet",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/les-fitness-harmony--blandonnet.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/les-fitness-harmony/blandonnet/",
       "canton": "Genève",
-      "visites": 145,
-      "note": "5/5",
-      "blurb": "Le centre au quartier St-Gervais à Genève. Relooking, nutrithérapie et massages pour prendre soin du corps et de l'esprit en toute discrétion.",
+      "visites": 0,
+      "note": null,
+      "blurb": "Harmony Fitness Blandonnet, face au centre commercial. Aménagement résolument contemporain et conditions d'entraînement pensées : le club nouvelle génération.",
       "reason": "Nous pensons que vous allez aimer"
     },
     {
-      "etab_name": "MAISON DU TEMPS",
-      "etab_slug": "maison-du-temps",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/maison-du-temps.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/maison-du-temps/",
+      "etab_name": "FITNESS HARMONY - VERSOIX",
+      "etab_slug": "les-fitness-harmony/versoix",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/les-fitness-harmony--versoix.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/les-fitness-harmony/versoix/",
       "canton": "Genève",
-      "visites": 80,
-      "note": "5/5",
-      "blurb": null,
+      "visites": 0,
+      "note": null,
+      "blurb": "Harmony Fitness Versoix, vue lac et Alpes. Grandes baies vitrées et technologie alliant force et douceur, avec le sentiment d'être en vacances à chaque séance.",
       "reason": "À découvrir dans le canton de Genève"
     },
     {
@@ -42,7 +42,7 @@
       "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/boutique-skin-spa-clarins-vevey.jpg",
       "etab_url_public": "https://www.bodypass.ch/etablissements/boutique-skin-spa-clarins-vevey/",
       "canton": null,
-      "visites": 14,
+      "visites": 20,
       "note": "5/5",
       "blurb": null,
       "reason": "Nouveau partenaire du réseau"

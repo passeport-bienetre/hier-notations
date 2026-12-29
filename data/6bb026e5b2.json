@@ -1,16 +1,16 @@
 {
   "carte": "39581",
   "name": "Gonca",
-  "yesterday_date": "2026-12-05",
-  "yesterday_date_pretty": "le 5 décembre 2026",
+  "yesterday_date": "2026-12-28",
+  "yesterday_date_pretty": "le 28 décembre 2026",
   "visits": [
     {
-      "etab_name": "19th AVENUE – Versonnex",
-      "etab_slug": "versonnex",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/versonnex.jpg",
-      "visite_id": "v_654d861e67d7",
+      "etab_name": "Belle et Naturelle",
+      "etab_slug": "belle-et-naturelle",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/belle-et-naturelle.jpg",
+      "visite_id": "v_bf98760de479",
       "canton": "Genève",
-      "date_iso": "2026-12-05"
+      "date_iso": "2026-12-28"
     }
   ],
   "suggestions": [
@@ -20,7 +20,7 @@
       "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/clinique-la-jouvence-geneve.jpg",
       "etab_url_public": "https://www.bodypass.ch/etablissements/clinique-la-jouvence-geneve/",
       "canton": "Genève",
-      "visites": 18,
+      "visites": 21,
       "note": "5/5",
       "blurb": "La Clinique La Jouvence à Genève. Approche personnalisée selon chaque type de peau, conseils sur-mesure : la médecine esthétique à l'écoute.",
       "reason": "Nous pensons que vous allez aimer"
@@ -31,7 +31,7 @@
       "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/fleur-depiderme.jpg",
       "etab_url_public": "https://www.bodypass.ch/etablissements/fleur-depiderme/",
       "canton": "Genève",
-      "visites": 136,
+      "visites": 140,
       "note": "5/5",
       "blurb": "La maison de beauté A Fleur d'Épiderme, spécialiste soins de la peau et épilation définitive. Technicité médicale et douceur esthétique, sans compromis sur le résultat.",
       "reason": "À découvrir dans le canton de Genève"
@@ -42,7 +42,7 @@
       "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/boutique-skin-spa-clarins-vevey.jpg",
       "etab_url_public": "https://www.bodypass.ch/etablissements/boutique-skin-spa-clarins-vevey/",
       "canton": null,
-      "visites": 9,
+      "visites": 20,
       "note": "5/5",
       "blurb": null,
       "reason": "Nouveau partenaire du réseau"
