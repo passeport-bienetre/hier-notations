@@ -1,30 +1,19 @@
 {
   "carte": "36636",
   "name": "Albertina",
-  "yesterday_date": "2026-12-29",
-  "yesterday_date_pretty": "le 29 décembre 2026",
+  "yesterday_date": "2026-12-30",
+  "yesterday_date_pretty": "le 30 décembre 2026",
   "visits": [
     {
-      "etab_name": "Le Beausquet Genève",
-      "etab_slug": "le-beausquet-geneve",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/le-beausquet-geneve.jpg",
-      "visite_id": "v_25c89fed91fa",
+      "etab_name": "CLARINS BOUTIQUE & SKIN SPA GENÈVE",
+      "etab_slug": "clarins-boutique-geneve",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/clarins-boutique-geneve.jpg",
+      "visite_id": "v_513a8f5406e8",
       "canton": "Genève",
-      "date_iso": "2026-12-29"
+      "date_iso": "2026-12-30"
     }
   ],
   "suggestions": [
-    {
-      "etab_name": "CLINIQUE LA JOUVENCE GENÈVE",
-      "etab_slug": "clinique-la-jouvence-geneve",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/clinique-la-jouvence-geneve.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/clinique-la-jouvence-geneve/",
-      "canton": "Genève",
-      "visites": 21,
-      "note": "5/5",
-      "blurb": "La Clinique La Jouvence à Genève. Approche personnalisée selon chaque type de peau, conseils sur-mesure : la médecine esthétique à l'écoute.",
-      "reason": "Nous pensons que vous allez aimer"
-    },
     {
       "etab_name": "Corps Sains",
       "etab_slug": "corps-sains",
@@ -34,6 +23,17 @@
       "visites": 145,
       "note": "5/5",
       "blurb": "Le centre au quartier St-Gervais à Genève. Relooking, nutrithérapie et massages pour prendre soin du corps et de l'esprit en toute discrétion.",
+      "reason": "Nous pensons que vous allez aimer"
+    },
+    {
+      "etab_name": "Hôtel Intercontinental Spa 5 Mondes",
+      "etab_slug": "hotel-intercontinental-spa-5-mondes",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/hotel-intercontinental-spa-5-mondes.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/hotel-intercontinental-spa-5-mondes/",
+      "canton": "Genève",
+      "visites": 494,
+      "note": "5/5",
+      "blurb": "Au cœur de Genève, l'adresse urbaine signée Cinq Mondes. Rituels d'ailleurs et piscine au 30e étage pour une pause hors du monde.",
       "reason": "À découvrir dans le canton de Genève"
     },
     {
@@ -42,7 +42,7 @@
       "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/boutique-skin-spa-clarins-vevey.jpg",
       "etab_url_public": "https://www.bodypass.ch/etablissements/boutique-skin-spa-clarins-vevey/",
       "canton": null,
-      "visites": 20,
+      "visites": 21,
       "note": "5/5",
       "blurb": null,
       "reason": "Nouveau partenaire du réseau"
