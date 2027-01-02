@@ -1,29 +1,40 @@
 {
   "carte": "35993",
   "name": "Kristel",
-  "yesterday_date": "2026-12-13",
-  "yesterday_date_pretty": "le 13 décembre 2026",
+  "yesterday_date": "2027-01-01",
+  "yesterday_date_pretty": "le 1 janvier 2027",
   "visits": [
     {
-      "etab_name": "Anzère SPA & Wellness",
-      "etab_slug": "anzere-spa-wellness",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/anzere-spa-wellness.jpg",
-      "visite_id": "v_a213fa6afc4f",
+      "etab_name": "SPA DES BISSES 4 VALLÉES",
+      "etab_slug": "spa-hotel-nendaz-4-vallees",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/spa-hotel-nendaz-4-vallees.jpg",
+      "visite_id": "v_6092a6b556ff",
       "canton": "Valais",
-      "date_iso": "2026-12-13"
+      "date_iso": "2027-01-01"
     }
   ],
   "suggestions": [
     {
-      "etab_name": "Bhumi",
-      "etab_slug": "biotonique-institut",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/biotonique-institut.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/biotonique-institut/",
-      "canton": "Vaud",
-      "visites": 322,
+      "etab_name": "Chandolin Boutique Hôtel",
+      "etab_slug": "chandolin-boutique-hotel",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/chandolin-boutique-hotel.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/chandolin-boutique-hotel/",
+      "canton": "Valais",
+      "visites": 177,
       "note": "5/5",
-      "blurb": "L'institut Bhumi mise sur la cosmétique naturelle et artisanale. Soins bio, ingrédients sourcés, atmosphère lumineuse : la beauté en mode conscient.",
+      "blurb": "L'Altitude Wellness du Chandolin Boutique Hotel, à 2000m d'altitude. Hammam, sauna, baie vitrée panoramique et soins signature Belle Luce en sommet valaisan.",
       "reason": "Nous pensons que vous allez aimer"
+    },
+    {
+      "etab_name": "LECRANS HOTEL & SPA",
+      "etab_slug": "le-st-gervais-hotel-spa",
+      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/le-st-gervais-hotel-spa.jpg",
+      "etab_url_public": "https://www.bodypass.ch/etablissements/le-st-gervais-hotel-spa/",
+      "canton": "Valais",
+      "visites": 208,
+      "note": "5/5",
+      "blurb": "Le Saint Gervais Hôtel & Spa au pied du Mont-Blanc, dans une demeure historique. Soins [comfort zone] certifiés B Corp depuis 2016, la beauté durable en cure thermale.",
+      "reason": "À découvrir dans le canton de Valais"
     },
     {
       "etab_name": "CLARINS BOUTIQUE & SKIN SPA VEVEY",
@@ -31,18 +42,7 @@
       "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/boutique-skin-spa-clarins-vevey.jpg",
       "etab_url_public": "https://www.bodypass.ch/etablissements/boutique-skin-spa-clarins-vevey/",
       "canton": null,
-      "visites": 14,
-      "note": "5/5",
-      "blurb": null,
-      "reason": "À découvrir dans le canton de nan"
-    },
-    {
-      "etab_name": "INSTITUT ELO POUR SOI",
-      "etab_slug": "institut-elo-pour-soi",
-      "etab_photo_url": "https://passeport-bienetre.github.io/bodypass-assets/etablissements/institut-elo-pour-soi.jpg",
-      "etab_url_public": "https://www.bodypass.ch/etablissements/institut-elo-pour-soi/",
-      "canton": "Vaud",
-      "visites": 6,
+      "visites": 22,
       "note": "5/5",
       "blurb": null,
       "reason": "Nouveau partenaire du réseau"
